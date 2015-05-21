@@ -1,0 +1,5 @@
+Welcome to the band_site wiki!
+
+This is where the band site code is version managed.
+
+The common code is managed with subtrees according to the following link (<a href=https://mackuba.eu/2010/02/04/sharing-code-between-projects-with-git-subtree/>INFO</a>)
